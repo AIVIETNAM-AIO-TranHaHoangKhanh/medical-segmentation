@@ -240,6 +240,6 @@ nnUNet_results/
 /apex/
 
 # nnUNet output folder
-/nnUNet_output/
+/nnUNet/
 
 
