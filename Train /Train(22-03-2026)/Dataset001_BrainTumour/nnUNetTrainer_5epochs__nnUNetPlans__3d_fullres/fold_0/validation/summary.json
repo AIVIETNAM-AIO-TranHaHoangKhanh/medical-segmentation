@@ -1,0 +1,838 @@
+{
+    "foreground_mean": {
+        "Dice": 0.7380287538937935,
+        "FN": 5302.590909090909,
+        "FP": 4780.318181818182,
+        "IoU": 0.6363565103281635,
+        "TN": 8896284.257575758,
+        "TP": 21632.833333333332,
+        "n_pred": 26413.151515151516,
+        "n_ref": 26935.424242424244
+    },
+    "mean": {
+        "1": {
+            "Dice": 0.6107458132597114,
+            "FN": 6097.454545454545,
+            "FP": 1521.6363636363637,
+            "IoU": 0.5188690938424074,
+            "TN": 8912929.272727273,
+            "TP": 7451.636363636364,
+            "n_pred": 8973.272727272728,
+            "n_ref": 13549.09090909091
+        },
+        "2": {
+            "Dice": 0.8135085409382257,
+            "FN": 7446.454545454545,
+            "FP": 10209.136363636364,
+            "IoU": 0.7110450422136357,
+            "TN": 8866509.772727273,
+            "TP": 43834.63636363636,
+            "n_pred": 54043.77272727273,
+            "n_ref": 51281.09090909091
+        },
+        "3": {
+            "Dice": 0.7898319074834432,
+            "FN": 2363.8636363636365,
+            "FP": 2610.181818181818,
+            "IoU": 0.6791553949284475,
+            "TN": 8909413.727272727,
+            "TP": 13612.227272727272,
+            "n_pred": 16222.40909090909,
+            "n_ref": 15976.09090909091
+        }
+    },
+    "metric_per_case": [
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.71025739813235,
+                    "FN": 11531,
+                    "FP": 4262,
+                    "IoU": 0.550697012802276,
+                    "TN": 8892850,
+                    "TP": 19357,
+                    "n_pred": 23619,
+                    "n_ref": 30888
+                },
+                "2": {
+                    "Dice": 0.8479357276414419,
+                    "FN": 22333,
+                    "FP": 5074,
+                    "IoU": 0.7360142554421113,
+                    "TN": 8824180,
+                    "TP": 76413,
+                    "n_pred": 81487,
+                    "n_ref": 98746
+                },
+                "3": {
+                    "Dice": 0.7769945338869142,
+                    "FN": 10493,
+                    "FP": 4439,
+                    "IoU": 0.6353156673586519,
+                    "TN": 8887055,
+                    "TP": 26013,
+                    "n_pred": 30452,
+                    "n_ref": 36506
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_072.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_072.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.09538002980625931,
+                    "FN": 542,
+                    "FP": 65,
+                    "IoU": 0.050078247261345854,
+                    "TN": 8927361,
+                    "TP": 32,
+                    "n_pred": 97,
+                    "n_ref": 574
+                },
+                "2": {
+                    "Dice": 0.9614210825069285,
+                    "FN": 3092,
+                    "FP": 2685,
+                    "IoU": 0.9257082599246409,
+                    "TN": 8850239,
+                    "TP": 71984,
+                    "n_pred": 74669,
+                    "n_ref": 75076
+                },
+                "3": {
+                    "Dice": 0.9723690773067332,
+                    "FN": 468,
+                    "FP": 363,
+                    "IoU": 0.9462240341681227,
+                    "TN": 8912547,
+                    "TP": 14622,
+                    "n_pred": 14985,
+                    "n_ref": 15090
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_077.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_077.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9447664768519701,
+                    "FN": 1422,
+                    "FP": 741,
+                    "IoU": 0.8953150711450972,
+                    "TN": 8907338,
+                    "TP": 18499,
+                    "n_pred": 19240,
+                    "n_ref": 19921
+                },
+                "2": {
+                    "Dice": 0.8881678745996966,
+                    "FN": 1773,
+                    "FP": 6189,
+                    "IoU": 0.798832714318199,
+                    "TN": 8888421,
+                    "TP": 31617,
+                    "n_pred": 37806,
+                    "n_ref": 33390
+                },
+                "3": {
+                    "Dice": 0.8836917718763605,
+                    "FN": 6161,
+                    "FP": 518,
+                    "IoU": 0.7916198677149632,
+                    "TN": 8895948,
+                    "TP": 25373,
+                    "n_pred": 25891,
+                    "n_ref": 31534
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_081.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_081.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.904770985088288,
+                    "FN": 46,
+                    "FP": 2451,
+                    "IoU": 0.8261020962462567,
+                    "TN": 8913641,
+                    "TP": 11862,
+                    "n_pred": 14313,
+                    "n_ref": 11908
+                },
+                "2": {
+                    "Dice": 0.8990371075676908,
+                    "FN": 26604,
+                    "FP": 3510,
+                    "IoU": 0.8165916524048212,
+                    "TN": 8763809,
+                    "TP": 134077,
+                    "n_pred": 137587,
+                    "n_ref": 160681
+                },
+                "3": {
+                    "Dice": 0.9164926050171952,
+                    "FN": 6971,
+                    "FP": 945,
+                    "IoU": 0.8458572680362185,
+                    "TN": 8876645,
+                    "TP": 43439,
+                    "n_pred": 44384,
+                    "n_ref": 50410
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_088.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_088.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7045981562128839,
+                    "FN": 4673,
+                    "FP": 550,
+                    "IoU": 0.5439224589591338,
+                    "TN": 8916548,
+                    "TP": 6229,
+                    "n_pred": 6779,
+                    "n_ref": 10902
+                },
+                "2": {
+                    "Dice": 0.920981649347778,
+                    "FN": 4198,
+                    "FP": 8311,
+                    "IoU": 0.853536595361036,
+                    "TN": 8842593,
+                    "TP": 72898,
+                    "n_pred": 81209,
+                    "n_ref": 77096
+                },
+                "3": {
+                    "Dice": 0.855039737235696,
+                    "FN": 920,
+                    "FP": 4023,
+                    "IoU": 0.7467855130372419,
+                    "TN": 8908479,
+                    "TP": 14578,
+                    "n_pred": 18601,
+                    "n_ref": 15498
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_094.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_094.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.26473733106627634,
+                    "FN": 82727,
+                    "FP": 1165,
+                    "IoU": 0.152563260770746,
+                    "TN": 8829005,
+                    "TP": 15103,
+                    "n_pred": 16268,
+                    "n_ref": 97830
+                },
+                "2": {
+                    "Dice": 0.26354212882668493,
+                    "FN": 28323,
+                    "FP": 81231,
+                    "IoU": 0.1517699526154418,
+                    "TN": 8798844,
+                    "TP": 19602,
+                    "n_pred": 100833,
+                    "n_ref": 47925
+                },
+                "3": {
+                    "Dice": 0.7708695458394617,
+                    "FN": 3346,
+                    "FP": 1795,
+                    "IoU": 0.6271665820581623,
+                    "TN": 8914211,
+                    "TP": 8648,
+                    "n_pred": 10443,
+                    "n_ref": 11994
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_097.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_097.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 60,
+                    "FP": 1024,
+                    "IoU": 0.0,
+                    "TN": 8926916,
+                    "TP": 0,
+                    "n_pred": 1024,
+                    "n_ref": 60
+                },
+                "2": {
+                    "Dice": 0.8152599217439911,
+                    "FN": 2378,
+                    "FP": 2910,
+                    "IoU": 0.6881339938664779,
+                    "TN": 8911044,
+                    "TP": 11668,
+                    "n_pred": 14578,
+                    "n_ref": 14046
+                },
+                "3": {
+                    "Dice": 0.8032479700187383,
+                    "FN": 70,
+                    "FP": 1190,
+                    "IoU": 0.6711899791231732,
+                    "TN": 8924168,
+                    "TP": 2572,
+                    "n_pred": 3762,
+                    "n_ref": 2642
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_102.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_102.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0351668169522092,
+                    "FN": 4271,
+                    "FP": 9,
+                    "IoU": 0.017898118402937126,
+                    "TN": 8923642,
+                    "TP": 78,
+                    "n_pred": 87,
+                    "n_ref": 4349
+                },
+                "2": {
+                    "Dice": 0.6445565453829917,
+                    "FN": 6715,
+                    "FP": 3220,
+                    "IoU": 0.47553185873409703,
+                    "TN": 8909057,
+                    "TP": 9008,
+                    "n_pred": 12228,
+                    "n_ref": 15723
+                },
+                "3": {
+                    "Dice": 0.6224182444061962,
+                    "FN": 1469,
+                    "FP": 2041,
+                    "IoU": 0.4518194596282992,
+                    "TN": 8921597,
+                    "TP": 2893,
+                    "n_pred": 4934,
+                    "n_ref": 4362
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_109.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_109.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7631155556957633,
+                    "FN": 7074,
+                    "FP": 435,
+                    "IoU": 0.616965925321363,
+                    "TN": 8908396,
+                    "TP": 12095,
+                    "n_pred": 12530,
+                    "n_ref": 19169
+                },
+                "2": {
+                    "Dice": 0.9001971645854849,
+                    "FN": 4767,
+                    "FP": 9052,
+                    "IoU": 0.8185077684821581,
+                    "TN": 8851859,
+                    "TP": 62322,
+                    "n_pred": 71374,
+                    "n_ref": 67089
+                },
+                "3": {
+                    "Dice": 0.7381201254321782,
+                    "FN": 1388,
+                    "FP": 8383,
+                    "IoU": 0.5849369185676054,
+                    "TN": 8904459,
+                    "TP": 13770,
+                    "n_pred": 22153,
+                    "n_ref": 15158
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_113.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_113.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 450,
+                    "FP": 236,
+                    "IoU": 0.0,
+                    "TN": 8927314,
+                    "TP": 0,
+                    "n_pred": 236,
+                    "n_ref": 450
+                },
+                "2": {
+                    "Dice": 0.7996510861008872,
+                    "FN": 3017,
+                    "FP": 6400,
+                    "IoU": 0.6661822048918823,
+                    "TN": 8899790,
+                    "TP": 18793,
+                    "n_pred": 25193,
+                    "n_ref": 21810
+                },
+                "3": {
+                    "Dice": 0.31100141043723556,
+                    "FN": 254,
+                    "FP": 3654,
+                    "IoU": 0.18413361169102296,
+                    "TN": 8923210,
+                    "TP": 882,
+                    "n_pred": 4536,
+                    "n_ref": 1136
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_114.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_114.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7805383022774327,
+                    "FN": 306,
+                    "FP": 118,
+                    "IoU": 0.6400679117147708,
+                    "TN": 8926822,
+                    "TP": 754,
+                    "n_pred": 872,
+                    "n_ref": 1060
+                },
+                "2": {
+                    "Dice": 0.8840857973558616,
+                    "FN": 1027,
+                    "FP": 7425,
+                    "IoU": 0.792252482548422,
+                    "TN": 8887316,
+                    "TP": 32232,
+                    "n_pred": 39657,
+                    "n_ref": 33259
+                },
+                "3": {
+                    "Dice": 0.7596771342720792,
+                    "FN": 150,
+                    "FP": 3929,
+                    "IoU": 0.612483374501235,
+                    "TN": 8917474,
+                    "TP": 6447,
+                    "n_pred": 10376,
+                    "n_ref": 6597
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_116.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_116.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.835464620630861,
+                    "FN": 89,
+                    "FP": 104,
+                    "IoU": 0.7174231332357247,
+                    "TN": 8927317,
+                    "TP": 490,
+                    "n_pred": 594,
+                    "n_ref": 579
+                },
+                "2": {
+                    "Dice": 0.8878640183079154,
+                    "FN": 2091,
+                    "FP": 4328,
+                    "IoU": 0.7983412396720179,
+                    "TN": 8896169,
+                    "TP": 25412,
+                    "n_pred": 29740,
+                    "n_ref": 27503
+                },
+                "3": {
+                    "Dice": 0.8366127023661271,
+                    "FN": 128,
+                    "FP": 1184,
+                    "IoU": 0.7191179618925284,
+                    "TN": 8923329,
+                    "TP": 3359,
+                    "n_pred": 4543,
+                    "n_ref": 3487
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_120.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_120.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9257770949060394,
+                    "FN": 1074,
+                    "FP": 182,
+                    "IoU": 0.8618109803058642,
+                    "TN": 8918911,
+                    "TP": 7833,
+                    "n_pred": 8015,
+                    "n_ref": 8907
+                },
+                "2": {
+                    "Dice": 0.9502962384604786,
+                    "FN": 2096,
+                    "FP": 3315,
+                    "IoU": 0.9052994504532885,
+                    "TN": 8870862,
+                    "TP": 51727,
+                    "n_pred": 55042,
+                    "n_ref": 53823
+                },
+                "3": {
+                    "Dice": 0.9211177052423343,
+                    "FN": 567,
+                    "FP": 1347,
+                    "IoU": 0.8537703415081366,
+                    "TN": 8914911,
+                    "TP": 11175,
+                    "n_pred": 12522,
+                    "n_ref": 11742
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_121.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_121.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9127318238707475,
+                    "FN": 212,
+                    "FP": 1322,
+                    "IoU": 0.8394725826705735,
+                    "TN": 8918444,
+                    "TP": 8022,
+                    "n_pred": 9344,
+                    "n_ref": 8234
+                },
+                "2": {
+                    "Dice": 0.9589591504831149,
+                    "FN": 7830,
+                    "FP": 2895,
+                    "IoU": 0.9211541995956626,
+                    "TN": 8791975,
+                    "TP": 125300,
+                    "n_pred": 128195,
+                    "n_ref": 133130
+                },
+                "3": {
+                    "Dice": 0.9568051316538203,
+                    "FN": 1930,
+                    "FP": 575,
+                    "IoU": 0.9171873450361996,
+                    "TN": 8897751,
+                    "TP": 27744,
+                    "n_pred": 28319,
+                    "n_ref": 29674
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_134.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_134.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9431988682642432,
+                    "FN": 635,
+                    "FP": 690,
+                    "IoU": 0.8925036508194061,
+                    "TN": 8915674,
+                    "TP": 11001,
+                    "n_pred": 11691,
+                    "n_ref": 11636
+                },
+                "2": {
+                    "Dice": 0.7902913962159923,
+                    "FN": 3162,
+                    "FP": 2912,
+                    "IoU": 0.6532907129402363,
+                    "TN": 8910481,
+                    "TP": 11445,
+                    "n_pred": 14357,
+                    "n_ref": 14607
+                },
+                "3": {
+                    "Dice": 0.9177056378891242,
+                    "FN": 3808,
+                    "FP": 390,
+                    "IoU": 0.8479261003441405,
+                    "TN": 8900395,
+                    "TP": 23407,
+                    "n_pred": 23797,
+                    "n_ref": 27215
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_135.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_135.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7860189092221946,
+                    "FN": 3053,
+                    "FP": 6430,
+                    "IoU": 0.6474721189591078,
+                    "TN": 8901100,
+                    "TP": 17417,
+                    "n_pred": 23847,
+                    "n_ref": 20470
+                },
+                "2": {
+                    "Dice": 0.8351642954206847,
+                    "FN": 9191,
+                    "FP": 10945,
+                    "IoU": 0.7169803364864296,
+                    "TN": 8856853,
+                    "TP": 51011,
+                    "n_pred": 61956,
+                    "n_ref": 60202
+                },
+                "3": {
+                    "Dice": 0.8473066506169125,
+                    "FN": 3680,
+                    "FP": 3931,
+                    "IoU": 0.7350668337510443,
+                    "TN": 8899272,
+                    "TP": 21117,
+                    "n_pred": 25048,
+                    "n_ref": 24797
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_144.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_144.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8539550851094264,
+                    "FN": 575,
+                    "FP": 446,
+                    "IoU": 0.7451323015476785,
+                    "TN": 8923994,
+                    "TP": 2985,
+                    "n_pred": 3431,
+                    "n_ref": 3560
+                },
+                "2": {
+                    "Dice": 0.8372080637000346,
+                    "FN": 2569,
+                    "FP": 3544,
+                    "IoU": 0.7199981678270428,
+                    "TN": 8906168,
+                    "TP": 15719,
+                    "n_pred": 19263,
+                    "n_ref": 18288
+                },
+                "3": {
+                    "Dice": 0.8692458084009717,
+                    "FN": 1480,
+                    "FP": 2934,
+                    "IoU": 0.768731007020853,
+                    "TN": 8908914,
+                    "TP": 14672,
+                    "n_pred": 17606,
+                    "n_ref": 16152
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_157.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_157.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6837182865705576,
+                    "FN": 2372,
+                    "FP": 3749,
+                    "IoU": 0.5194315772944963,
+                    "TN": 8915263,
+                    "TP": 6616,
+                    "n_pred": 10365,
+                    "n_ref": 8988
+                },
+                "2": {
+                    "Dice": 0.7321303258145363,
+                    "FN": 1067,
+                    "FP": 4277,
+                    "IoU": 0.5774491974381276,
+                    "TN": 8915353,
+                    "TP": 7303,
+                    "n_pred": 11580,
+                    "n_ref": 8370
+                },
+                "3": {
+                    "Dice": 0.8406997709663272,
+                    "FN": 1735,
+                    "FP": 1534,
+                    "IoU": 0.7251786464901219,
+                    "TN": 8916105,
+                    "TP": 8626,
+                    "n_pred": 10160,
+                    "n_ref": 10361
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_158.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_158.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9062857142857143,
+                    "FN": 310,
+                    "FP": 510,
+                    "IoU": 0.8286311389759665,
+                    "TN": 8923215,
+                    "TP": 3965,
+                    "n_pred": 4475,
+                    "n_ref": 4275
+                },
+                "2": {
+                    "Dice": 0.8362734288864389,
+                    "FN": 4236,
+                    "FP": 1110,
+                    "IoU": 0.7186167693036476,
+                    "TN": 8909001,
+                    "TP": 13653,
+                    "n_pred": 14763,
+                    "n_ref": 17889
+                },
+                "3": {
+                    "Dice": 0.8447748576543425,
+                    "FN": 5924,
+                    "FP": 319,
+                    "IoU": 0.7312642589643149,
+                    "TN": 8904769,
+                    "TP": 16988,
+                    "n_pred": 17307,
+                    "n_ref": 22912
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_167.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_167.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7648084243480736,
+                    "FN": 12666,
+                    "FP": 556,
+                    "IoU": 0.6191820276497696,
+                    "TN": 8893280,
+                    "TP": 21498,
+                    "n_pred": 22054,
+                    "n_ref": 34164
+                },
+                "2": {
+                    "Dice": 0.4700352526439483,
+                    "FN": 5853,
+                    "FP": 47365,
+                    "IoU": 0.30721966205837176,
+                    "TN": 8851182,
+                    "TP": 23600,
+                    "n_pred": 70965,
+                    "n_ref": 29453
+                },
+                "3": {
+                    "Dice": 0.6199114412226825,
+                    "FN": 706,
+                    "FP": 4616,
+                    "IoU": 0.4491823638998137,
+                    "TN": 8918338,
+                    "TP": 4340,
+                    "n_pred": 8956,
+                    "n_ref": 5046
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_170.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_170.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6211180124223602,
+                    "FN": 56,
+                    "FP": 66,
+                    "IoU": 0.45045045045045046,
+                    "TN": 8927778,
+                    "TP": 100,
+                    "n_pred": 166,
+                    "n_ref": 156
+                },
+                "2": {
+                    "Dice": 0.937783358667636,
+                    "FN": 1734,
+                    "FP": 2973,
+                    "IoU": 0.882855080759563,
+                    "TN": 8887819,
+                    "TP": 35474,
+                    "n_pred": 38447,
+                    "n_ref": 37208
+                },
+                "3": {
+                    "Dice": 0.9207149404216315,
+                    "FN": 177,
+                    "FP": 861,
+                    "IoU": 0.8530785562632697,
+                    "TN": 8920935,
+                    "TP": 6027,
+                    "n_pred": 6888,
+                    "n_ref": 6204
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_172.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_172.nii"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 8365,
+                    "IoU": 0.0,
+                    "TN": 8919635,
+                    "TP": 0,
+                    "n_pred": 8365,
+                    "n_ref": 0
+                },
+                "2": {
+                    "Dice": 0.8363462863807454,
+                    "FN": 19766,
+                    "FP": 4930,
+                    "IoU": 0.7187243735763098,
+                    "TN": 8840200,
+                    "TP": 63104,
+                    "n_pred": 68034,
+                    "n_ref": 82870
+                },
+                "3": {
+                    "Dice": 0.3914851624726863,
+                    "FN": 180,
+                    "FP": 8453,
+                    "IoU": 0.24338299737072744,
+                    "TN": 8916590,
+                    "TP": 2777,
+                    "n_pred": 11230,
+                    "n_ref": 2957
+                }
+            },
+            "prediction_file": "./dataset/nnUNet_results/Dataset001_BrainTumour/nnUNetTrainer_5epochs__nnUNetPlans__3d_fullres/fold_0/validation/BRATS_174.nii",
+            "reference_file": "./dataset/nnUNet_preprocessed/Dataset001_BrainTumour/gt_segmentations/BRATS_174.nii"
+        }
+    ]
+}

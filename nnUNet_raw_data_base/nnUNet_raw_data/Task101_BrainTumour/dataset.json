@@ -1,0 +1,795 @@
+{
+    "description": "",
+    "labels": {
+        "0": "background",
+        "1": "necrotic tumor core",
+        "2": "peritumoral edematous/invaded tissue",
+        "3": "",
+        "4": "GD-enhancing tumor"
+    },
+    "licence": "hands off!",
+    "modality": {
+        "0": "flair",
+        "1": "t1",
+        "2": "t1ce",
+        "3": "t2"
+    },
+    "name": "Task101_BrainTumour",
+    "numTest": 20,
+    "numTraining": 187,
+    "reference": "",
+    "release": "0.0",
+    "tensorImageSize": "4D",
+    "test": [
+        "./imagesTs/BRATS_188.nii.gz",
+        "./imagesTs/BRATS_189.nii.gz",
+        "./imagesTs/BRATS_190.nii.gz",
+        "./imagesTs/BRATS_191.nii.gz",
+        "./imagesTs/BRATS_192.nii.gz",
+        "./imagesTs/BRATS_193.nii.gz",
+        "./imagesTs/BRATS_194.nii.gz",
+        "./imagesTs/BRATS_195.nii.gz",
+        "./imagesTs/BRATS_196.nii.gz",
+        "./imagesTs/BRATS_197.nii.gz",
+        "./imagesTs/BRATS_198.nii.gz",
+        "./imagesTs/BRATS_199.nii.gz",
+        "./imagesTs/BRATS_200.nii.gz",
+        "./imagesTs/BRATS_201.nii.gz",
+        "./imagesTs/BRATS_202.nii.gz",
+        "./imagesTs/BRATS_203.nii.gz",
+        "./imagesTs/BRATS_204.nii.gz",
+        "./imagesTs/BRATS_205.nii.gz",
+        "./imagesTs/BRATS_206.nii.gz",
+        "./imagesTs/BRATS_207.nii.gz"
+    ],
+    "training": [
+        {
+            "image": "./imagesTr/BRATS_001.nii.gz",
+            "label": "./labelsTr/BRATS_001.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_002.nii.gz",
+            "label": "./labelsTr/BRATS_002.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_003.nii.gz",
+            "label": "./labelsTr/BRATS_003.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_004.nii.gz",
+            "label": "./labelsTr/BRATS_004.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_005.nii.gz",
+            "label": "./labelsTr/BRATS_005.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_006.nii.gz",
+            "label": "./labelsTr/BRATS_006.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_007.nii.gz",
+            "label": "./labelsTr/BRATS_007.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_008.nii.gz",
+            "label": "./labelsTr/BRATS_008.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_009.nii.gz",
+            "label": "./labelsTr/BRATS_009.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_010.nii.gz",
+            "label": "./labelsTr/BRATS_010.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_011.nii.gz",
+            "label": "./labelsTr/BRATS_011.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_012.nii.gz",
+            "label": "./labelsTr/BRATS_012.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_013.nii.gz",
+            "label": "./labelsTr/BRATS_013.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_014.nii.gz",
+            "label": "./labelsTr/BRATS_014.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_015.nii.gz",
+            "label": "./labelsTr/BRATS_015.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_016.nii.gz",
+            "label": "./labelsTr/BRATS_016.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_017.nii.gz",
+            "label": "./labelsTr/BRATS_017.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_018.nii.gz",
+            "label": "./labelsTr/BRATS_018.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_019.nii.gz",
+            "label": "./labelsTr/BRATS_019.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_020.nii.gz",
+            "label": "./labelsTr/BRATS_020.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_021.nii.gz",
+            "label": "./labelsTr/BRATS_021.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_022.nii.gz",
+            "label": "./labelsTr/BRATS_022.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_023.nii.gz",
+            "label": "./labelsTr/BRATS_023.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_024.nii.gz",
+            "label": "./labelsTr/BRATS_024.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_025.nii.gz",
+            "label": "./labelsTr/BRATS_025.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_026.nii.gz",
+            "label": "./labelsTr/BRATS_026.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_027.nii.gz",
+            "label": "./labelsTr/BRATS_027.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_028.nii.gz",
+            "label": "./labelsTr/BRATS_028.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_029.nii.gz",
+            "label": "./labelsTr/BRATS_029.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_030.nii.gz",
+            "label": "./labelsTr/BRATS_030.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_031.nii.gz",
+            "label": "./labelsTr/BRATS_031.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_032.nii.gz",
+            "label": "./labelsTr/BRATS_032.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_033.nii.gz",
+            "label": "./labelsTr/BRATS_033.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_034.nii.gz",
+            "label": "./labelsTr/BRATS_034.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_035.nii.gz",
+            "label": "./labelsTr/BRATS_035.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_036.nii.gz",
+            "label": "./labelsTr/BRATS_036.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_037.nii.gz",
+            "label": "./labelsTr/BRATS_037.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_038.nii.gz",
+            "label": "./labelsTr/BRATS_038.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_039.nii.gz",
+            "label": "./labelsTr/BRATS_039.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_040.nii.gz",
+            "label": "./labelsTr/BRATS_040.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_041.nii.gz",
+            "label": "./labelsTr/BRATS_041.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_042.nii.gz",
+            "label": "./labelsTr/BRATS_042.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_043.nii.gz",
+            "label": "./labelsTr/BRATS_043.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_044.nii.gz",
+            "label": "./labelsTr/BRATS_044.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_045.nii.gz",
+            "label": "./labelsTr/BRATS_045.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_046.nii.gz",
+            "label": "./labelsTr/BRATS_046.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_047.nii.gz",
+            "label": "./labelsTr/BRATS_047.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_048.nii.gz",
+            "label": "./labelsTr/BRATS_048.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_049.nii.gz",
+            "label": "./labelsTr/BRATS_049.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_050.nii.gz",
+            "label": "./labelsTr/BRATS_050.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_051.nii.gz",
+            "label": "./labelsTr/BRATS_051.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_052.nii.gz",
+            "label": "./labelsTr/BRATS_052.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_053.nii.gz",
+            "label": "./labelsTr/BRATS_053.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_054.nii.gz",
+            "label": "./labelsTr/BRATS_054.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_055.nii.gz",
+            "label": "./labelsTr/BRATS_055.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_056.nii.gz",
+            "label": "./labelsTr/BRATS_056.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_057.nii.gz",
+            "label": "./labelsTr/BRATS_057.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_058.nii.gz",
+            "label": "./labelsTr/BRATS_058.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_059.nii.gz",
+            "label": "./labelsTr/BRATS_059.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_060.nii.gz",
+            "label": "./labelsTr/BRATS_060.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_061.nii.gz",
+            "label": "./labelsTr/BRATS_061.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_062.nii.gz",
+            "label": "./labelsTr/BRATS_062.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_063.nii.gz",
+            "label": "./labelsTr/BRATS_063.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_064.nii.gz",
+            "label": "./labelsTr/BRATS_064.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_065.nii.gz",
+            "label": "./labelsTr/BRATS_065.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_066.nii.gz",
+            "label": "./labelsTr/BRATS_066.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_067.nii.gz",
+            "label": "./labelsTr/BRATS_067.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_068.nii.gz",
+            "label": "./labelsTr/BRATS_068.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_069.nii.gz",
+            "label": "./labelsTr/BRATS_069.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_070.nii.gz",
+            "label": "./labelsTr/BRATS_070.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_071.nii.gz",
+            "label": "./labelsTr/BRATS_071.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_072.nii.gz",
+            "label": "./labelsTr/BRATS_072.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_073.nii.gz",
+            "label": "./labelsTr/BRATS_073.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_074.nii.gz",
+            "label": "./labelsTr/BRATS_074.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_075.nii.gz",
+            "label": "./labelsTr/BRATS_075.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_076.nii.gz",
+            "label": "./labelsTr/BRATS_076.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_077.nii.gz",
+            "label": "./labelsTr/BRATS_077.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_078.nii.gz",
+            "label": "./labelsTr/BRATS_078.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_079.nii.gz",
+            "label": "./labelsTr/BRATS_079.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_080.nii.gz",
+            "label": "./labelsTr/BRATS_080.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_081.nii.gz",
+            "label": "./labelsTr/BRATS_081.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_082.nii.gz",
+            "label": "./labelsTr/BRATS_082.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_083.nii.gz",
+            "label": "./labelsTr/BRATS_083.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_084.nii.gz",
+            "label": "./labelsTr/BRATS_084.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_085.nii.gz",
+            "label": "./labelsTr/BRATS_085.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_086.nii.gz",
+            "label": "./labelsTr/BRATS_086.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_087.nii.gz",
+            "label": "./labelsTr/BRATS_087.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_088.nii.gz",
+            "label": "./labelsTr/BRATS_088.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_089.nii.gz",
+            "label": "./labelsTr/BRATS_089.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_090.nii.gz",
+            "label": "./labelsTr/BRATS_090.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_091.nii.gz",
+            "label": "./labelsTr/BRATS_091.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_092.nii.gz",
+            "label": "./labelsTr/BRATS_092.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_093.nii.gz",
+            "label": "./labelsTr/BRATS_093.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_094.nii.gz",
+            "label": "./labelsTr/BRATS_094.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_095.nii.gz",
+            "label": "./labelsTr/BRATS_095.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_096.nii.gz",
+            "label": "./labelsTr/BRATS_096.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_097.nii.gz",
+            "label": "./labelsTr/BRATS_097.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_098.nii.gz",
+            "label": "./labelsTr/BRATS_098.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_099.nii.gz",
+            "label": "./labelsTr/BRATS_099.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_100.nii.gz",
+            "label": "./labelsTr/BRATS_100.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_101.nii.gz",
+            "label": "./labelsTr/BRATS_101.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_102.nii.gz",
+            "label": "./labelsTr/BRATS_102.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_103.nii.gz",
+            "label": "./labelsTr/BRATS_103.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_104.nii.gz",
+            "label": "./labelsTr/BRATS_104.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_105.nii.gz",
+            "label": "./labelsTr/BRATS_105.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_106.nii.gz",
+            "label": "./labelsTr/BRATS_106.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_107.nii.gz",
+            "label": "./labelsTr/BRATS_107.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_108.nii.gz",
+            "label": "./labelsTr/BRATS_108.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_109.nii.gz",
+            "label": "./labelsTr/BRATS_109.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_110.nii.gz",
+            "label": "./labelsTr/BRATS_110.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_111.nii.gz",
+            "label": "./labelsTr/BRATS_111.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_112.nii.gz",
+            "label": "./labelsTr/BRATS_112.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_113.nii.gz",
+            "label": "./labelsTr/BRATS_113.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_114.nii.gz",
+            "label": "./labelsTr/BRATS_114.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_115.nii.gz",
+            "label": "./labelsTr/BRATS_115.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_116.nii.gz",
+            "label": "./labelsTr/BRATS_116.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_117.nii.gz",
+            "label": "./labelsTr/BRATS_117.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_118.nii.gz",
+            "label": "./labelsTr/BRATS_118.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_119.nii.gz",
+            "label": "./labelsTr/BRATS_119.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_120.nii.gz",
+            "label": "./labelsTr/BRATS_120.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_121.nii.gz",
+            "label": "./labelsTr/BRATS_121.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_122.nii.gz",
+            "label": "./labelsTr/BRATS_122.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_123.nii.gz",
+            "label": "./labelsTr/BRATS_123.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_124.nii.gz",
+            "label": "./labelsTr/BRATS_124.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_125.nii.gz",
+            "label": "./labelsTr/BRATS_125.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_126.nii.gz",
+            "label": "./labelsTr/BRATS_126.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_127.nii.gz",
+            "label": "./labelsTr/BRATS_127.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_128.nii.gz",
+            "label": "./labelsTr/BRATS_128.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_129.nii.gz",
+            "label": "./labelsTr/BRATS_129.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_130.nii.gz",
+            "label": "./labelsTr/BRATS_130.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_131.nii.gz",
+            "label": "./labelsTr/BRATS_131.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_132.nii.gz",
+            "label": "./labelsTr/BRATS_132.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_133.nii.gz",
+            "label": "./labelsTr/BRATS_133.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_134.nii.gz",
+            "label": "./labelsTr/BRATS_134.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_135.nii.gz",
+            "label": "./labelsTr/BRATS_135.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_136.nii.gz",
+            "label": "./labelsTr/BRATS_136.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_137.nii.gz",
+            "label": "./labelsTr/BRATS_137.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_138.nii.gz",
+            "label": "./labelsTr/BRATS_138.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_139.nii.gz",
+            "label": "./labelsTr/BRATS_139.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_140.nii.gz",
+            "label": "./labelsTr/BRATS_140.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_141.nii.gz",
+            "label": "./labelsTr/BRATS_141.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_142.nii.gz",
+            "label": "./labelsTr/BRATS_142.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_143.nii.gz",
+            "label": "./labelsTr/BRATS_143.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_144.nii.gz",
+            "label": "./labelsTr/BRATS_144.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_145.nii.gz",
+            "label": "./labelsTr/BRATS_145.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_146.nii.gz",
+            "label": "./labelsTr/BRATS_146.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_147.nii.gz",
+            "label": "./labelsTr/BRATS_147.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_148.nii.gz",
+            "label": "./labelsTr/BRATS_148.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_149.nii.gz",
+            "label": "./labelsTr/BRATS_149.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_150.nii.gz",
+            "label": "./labelsTr/BRATS_150.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_151.nii.gz",
+            "label": "./labelsTr/BRATS_151.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_152.nii.gz",
+            "label": "./labelsTr/BRATS_152.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_153.nii.gz",
+            "label": "./labelsTr/BRATS_153.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_154.nii.gz",
+            "label": "./labelsTr/BRATS_154.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_155.nii.gz",
+            "label": "./labelsTr/BRATS_155.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_156.nii.gz",
+            "label": "./labelsTr/BRATS_156.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_157.nii.gz",
+            "label": "./labelsTr/BRATS_157.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_158.nii.gz",
+            "label": "./labelsTr/BRATS_158.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_159.nii.gz",
+            "label": "./labelsTr/BRATS_159.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_160.nii.gz",
+            "label": "./labelsTr/BRATS_160.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_161.nii.gz",
+            "label": "./labelsTr/BRATS_161.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_162.nii.gz",
+            "label": "./labelsTr/BRATS_162.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_163.nii.gz",
+            "label": "./labelsTr/BRATS_163.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_164.nii.gz",
+            "label": "./labelsTr/BRATS_164.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_165.nii.gz",
+            "label": "./labelsTr/BRATS_165.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_166.nii.gz",
+            "label": "./labelsTr/BRATS_166.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_167.nii.gz",
+            "label": "./labelsTr/BRATS_167.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_168.nii.gz",
+            "label": "./labelsTr/BRATS_168.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_169.nii.gz",
+            "label": "./labelsTr/BRATS_169.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_170.nii.gz",
+            "label": "./labelsTr/BRATS_170.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_171.nii.gz",
+            "label": "./labelsTr/BRATS_171.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_172.nii.gz",
+            "label": "./labelsTr/BRATS_172.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_173.nii.gz",
+            "label": "./labelsTr/BRATS_173.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_174.nii.gz",
+            "label": "./labelsTr/BRATS_174.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_175.nii.gz",
+            "label": "./labelsTr/BRATS_175.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_176.nii.gz",
+            "label": "./labelsTr/BRATS_176.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_177.nii.gz",
+            "label": "./labelsTr/BRATS_177.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_178.nii.gz",
+            "label": "./labelsTr/BRATS_178.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_179.nii.gz",
+            "label": "./labelsTr/BRATS_179.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_180.nii.gz",
+            "label": "./labelsTr/BRATS_180.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_181.nii.gz",
+            "label": "./labelsTr/BRATS_181.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_182.nii.gz",
+            "label": "./labelsTr/BRATS_182.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_183.nii.gz",
+            "label": "./labelsTr/BRATS_183.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_184.nii.gz",
+            "label": "./labelsTr/BRATS_184.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_185.nii.gz",
+            "label": "./labelsTr/BRATS_185.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_186.nii.gz",
+            "label": "./labelsTr/BRATS_186.nii.gz"
+        },
+        {
+            "image": "./imagesTr/BRATS_187.nii.gz",
+            "label": "./labelsTr/BRATS_187.nii.gz"
+        }
+    ]
+}
