@@ -39,7 +39,7 @@ hiddenlayer @ git+https://github.com/nanohanno/hiddenlayer.git@321c5d934c6ed3a7e
 httpcore==1.0.9
 httpx==0.28.1
 huggingface_hub==1.7.2
-idna==3.11
+idna==3.15
 imagecodecs==2026.3.6
 ImageIO==2.37.3
 ipykernel==7.2.0
