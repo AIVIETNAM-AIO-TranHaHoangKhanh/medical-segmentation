@@ -102,7 +102,7 @@ shellingham==1.5.4
 simpleitk==2.5.3
 six==1.17.0
 stack-data==0.6.3
-starlette==0.52.1
+starlette==1.0.1
 sympy==1.14.0
 threadpoolctl==3.6.0
 tifffile==2026.3.3
